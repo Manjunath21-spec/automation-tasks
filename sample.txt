@@ -1,0 +1,4 @@
+Hello, you can contact us at support@example.com.
+Send feedback to feedback@test.org.
+Not an email: hello@world, test@123
+Another valid email: admin@gmail.com

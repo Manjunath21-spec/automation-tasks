@@ -1,0 +1,3 @@
+support@example.com
+feedback@test.org
+admin@gmail.com
